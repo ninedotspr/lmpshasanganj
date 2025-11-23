@@ -1,0 +1,2150 @@
+.elementor-25 .elementor-element.elementor-element-c25e896 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider .bdt-prime-slider-content .bdt-main-title .bdt-title-tag {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 65px;
+    text-decoration: none;
+}
+
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider .bdt-slider-excerpt {
+    color: #FFFFFF;
+    font-family: "Montserrat", Sans-serif;
+    text-decoration: none;
+}
+
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider-dragon .bdt-ps-dragon-button .bdt-ps-button-text {
+    color: #FFFFFF;
+    font-family: "Montserrat", Sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider-dragon .bdt-ps-dragon-button .bdt-ps-button-arrow,
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider-dragon .bdt-ps-dragon-button .bdt-ps-button-small-circle {
+    background-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider-dragon .bdt-ps-dragon-button .bdt-ps-button-arrow:after {
+    border-left-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider-dragon .bdt-ps-dragon-button .bdt-ps-button-border-circle {
+    border-color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider-dragon .bdt-ps-dragon-button:hover .bdt-ps-button-border-circle {
+    border-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-0aca724 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 30px;
+    --row-gap: 0px;
+    --column-gap: 30px;
+    --padding-top: 30px;
+    --padding-bottom: 30px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-0aca724:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-0aca724>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-ae64677);
+}
+
+.elementor-25 .elementor-element.elementor-element-64cbca6 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --align-items: flex-start;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-64cbca6.e-con {
+    --order: 99999/* order end hack */
+    ;
+}
+
+.elementor-25 .elementor-element.elementor-element-4b60681 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+}
+
+.elementor-widget-heading .elementor-heading-title {
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+    color: var( --e-global-color-primary);
+}
+
+.elementor-25 .elementor-element.elementor-element-4583676 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-df11a05 {
+    text-align: left;
+}
+
+.elementor-25 .elementor-element.elementor-element-df11a05 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-8795155 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 10px;
+    --padding-bottom: 10px;
+    --padding-left: 15px;
+    --padding-right: 10px;
+}
+
+.elementor-widget-button .elementor-button {
+    background-color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-accent-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-accent-font-weight);
+}
+
+.elementor-25 .elementor-element.elementor-element-b56bf03 .elementor-button {
+    background-color: #FFFFFF;
+    font-family: "Montserrat", Sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    fill: var( --e-global-color-ae64677);
+    color: var( --e-global-color-ae64677);
+    padding: 25px 50px 25px 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-b56bf03>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-b56bf03 {
+    z-index: 10;
+}
+
+.elementor-25 .elementor-element.elementor-element-b56bf03 .elementor-button-content-wrapper {
+    flex-direction: row-reverse;
+}
+
+.elementor-25 .elementor-element.elementor-element-b56bf03 .elementor-button .elementor-button-content-wrapper {
+    gap: 20px;
+}
+
+.elementor-25 .elementor-element.elementor-element-3d4e9aa {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-01c3b8d {
+    --display: flex;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-widget-icon-box.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-box.elementor-view-framed .elementor-icon,
+.elementor-widget-icon-box.elementor-view-default .elementor-icon {
+    fill: var( --e-global-color-primary);
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-box .elementor-icon-box-title,
+.elementor-widget-icon-box .elementor-icon-box-title a {
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-widget-icon-box .elementor-icon-box-title {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-box:has(:hover) .elementor-icon-box-title,
+.elementor-widget-icon-box:has(:focus) .elementor-icon-box-title {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-box .elementor-icon-box-description {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+    color: var( --e-global-color-text);
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07:hover .elementor-widget-container {
+    background-color: #361674;
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07>.elementor-widget-container {
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: #5B526D;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07 {
+    --icon-box-icon-margin: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07.elementor-view-framed .elementor-icon,
+.elementor-25 .elementor-element.elementor-element-2251d07.elementor-view-default .elementor-icon {
+    fill: var( --e-global-color-24a0187);
+    color: var( --e-global-color-24a0187);
+    border-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07 .elementor-icon-box-title,
+.elementor-25 .elementor-element.elementor-element-2251d07 .elementor-icon-box-title a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07 .elementor-icon-box-title {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-2251d07 .elementor-icon-box-description {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-4973382 {
+    --display: flex;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0:hover .elementor-widget-container {
+    background-color: #361674;
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0>.elementor-widget-container {
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: #5B526D;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0 {
+    --icon-box-icon-margin: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0.elementor-view-framed .elementor-icon,
+.elementor-25 .elementor-element.elementor-element-2fdd4c0.elementor-view-default .elementor-icon {
+    fill: var( --e-global-color-24a0187);
+    color: var( --e-global-color-24a0187);
+    border-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0 .elementor-icon-box-title,
+.elementor-25 .elementor-element.elementor-element-2fdd4c0 .elementor-icon-box-title a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0 .elementor-icon-box-title {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-2fdd4c0 .elementor-icon-box-description {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-cf91929 {
+    --display: flex;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682:hover .elementor-widget-container {
+    background-color: #361674;
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682>.elementor-widget-container {
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: #5B526D;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682 {
+    --icon-box-icon-margin: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682.elementor-view-framed .elementor-icon,
+.elementor-25 .elementor-element.elementor-element-d0b9682.elementor-view-default .elementor-icon {
+    fill: var( --e-global-color-24a0187);
+    color: var( --e-global-color-24a0187);
+    border-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682 .elementor-icon-box-title,
+.elementor-25 .elementor-element.elementor-element-d0b9682 .elementor-icon-box-title a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682 .elementor-icon-box-title {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-d0b9682 .elementor-icon-box-description {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-1fbc6f2 {
+    --display: flex;
+    --padding-top: 00px;
+    --padding-bottom: 00px;
+    --padding-left: 00px;
+    --padding-right: 00px;
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2:hover .elementor-widget-container {
+    background-color: #361674;
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2>.elementor-widget-container {
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: #5B526D;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2 {
+    --icon-box-icon-margin: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2.elementor-view-framed .elementor-icon,
+.elementor-25 .elementor-element.elementor-element-c7ff5b2.elementor-view-default .elementor-icon {
+    fill: var( --e-global-color-24a0187);
+    color: var( --e-global-color-24a0187);
+    border-color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2 .elementor-icon-box-title,
+.elementor-25 .elementor-element.elementor-element-c7ff5b2 .elementor-icon-box-title a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2 .elementor-icon-box-title {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-c7ff5b2 .elementor-icon-box-description {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-1eeb155 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 30px;
+    --row-gap: 0px;
+    --column-gap: 30px;
+    --padding-top: 50px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+    --z-index: 0;
+}
+
+.elementor-25 .elementor-element.elementor-element-1b0acbe {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+}
+
+.elementor-25 .elementor-element.elementor-element-1aee4b6 {
+    text-align: left;
+}
+
+.elementor-25 .elementor-element.elementor-element-1aee4b6 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #3E266B;
+}
+
+.elementor-widget-text-editor {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+    color: var( --e-global-color-text);
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap,
+.elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-primary);
+}
+
+.elementor-25 .elementor-element.elementor-element-158691e {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.elementor-widget-icon-list .elementor-icon-list-item:not(:last-child):after {
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-widget-icon-list .elementor-icon-list-icon i {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-list .elementor-icon-list-icon svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-list .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-widget-icon-list .elementor-icon-list-item>a {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-widget-icon-list .elementor-icon-list-text {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(0px/2);
+    margin-left: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-0px/2);
+    margin-left: calc(-0px/2);
+}
+
+body.rtl .elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-0px/2);
+}
+
+body:not(.rtl) .elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-icon i {
+    color: #047EFC;
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-icon svg {
+    fill: #047EFC;
+    transition: fill 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-icon {
+    padding-right: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-item>a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-text {
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(0px/2);
+    margin-left: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-0px/2);
+    margin-left: calc(-0px/2);
+}
+
+body.rtl .elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-0px/2);
+}
+
+body:not(.rtl) .elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-icon i {
+    color: var( --e-global-color-24a0187);
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-icon svg {
+    fill: var( --e-global-color-24a0187);
+    transition: fill 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-icon {
+    padding-right: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-item>a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-text {
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(0px/2);
+    margin-left: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-0px/2);
+    margin-left: calc(-0px/2);
+}
+
+body.rtl .elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-0px/2);
+}
+
+body:not(.rtl) .elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-icon i {
+    color: #ADFC04;
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-icon svg {
+    fill: #ADFC04;
+    transition: fill 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-icon {
+    padding-right: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-item>a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-text {
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(0px/2);
+    margin-left: calc(0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-0px/2);
+    margin-left: calc(-0px/2);
+}
+
+body.rtl .elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-0px/2);
+}
+
+body:not(.rtl) .elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-0px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-icon i {
+    color: #FC0404;
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-icon svg {
+    fill: #FC0404;
+    transition: fill 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-icon {
+    padding-right: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-item>a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-text {
+    transition: color 0.3s;
+}
+
+.elementor-25 .elementor-element.elementor-element-b1b4eb0 .elementor-button {
+    background-color: var( --e-global-color-24a0187);
+    font-family: "Montserrat", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+    border-radius: 0px 0px 0px 0px;
+    padding: 20px 30px 20px 30px;
+}
+
+.elementor-25 .elementor-element.elementor-element-b1b4eb0>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-b1b4eb0 .elementor-button-content-wrapper {
+    flex-direction: row-reverse;
+}
+
+.elementor-25 .elementor-element.elementor-element-b1b4eb0 .elementor-button .elementor-button-content-wrapper {
+    gap: 20px;
+}
+
+.elementor-25 .elementor-element.elementor-element-54b574a {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --justify-content: flex-end;
+}
+
+.elementor-25 .elementor-element.elementor-element-54b574a:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-54b574a>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://lmps.ind.in/wp-content/uploads/2025/01/Untitled-design-1.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-25 .elementor-element.elementor-element-e0084a2 {
+    --display: flex;
+    --justify-content: flex-end;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .ekit-video-popup-btn {
+    background-color: var( --e-global-color-24a0187);
+    width: 60px;
+    height: 60px;
+    --glow-size: 44px;
+    color: #ffffff;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .video-content {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .ekit-video-popup-btn.glow-btn:before {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .ekit-video-popup-btn.glow-btn:after {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .ekit-video-popup-btn.glow-btn>i:after {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .ekit-video-popup-btn svg path {
+    stroke: #ffffff;
+    fill: #ffffff;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .ekit-video-popup-btn:hover {
+    color: #ffffff;
+}
+
+.elementor-25 .elementor-element.elementor-element-b02b96f .ekit-video-popup-btn:hover svg path {
+    stroke: #ffffff;
+    fill: #ffffff;
+}
+
+.elementor-25 .elementor-element.elementor-element-3110015 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-3110015 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-1ea100c {
+    text-align: center;
+    font-family: "Montserrat", Sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #DFCDCD;
+}
+
+.elementor-25 .elementor-element.elementor-element-53eefa3 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+}
+
+.elementor-25 .elementor-element.elementor-element-0c47cc6 .ekit-dropcap-cotnent {
+    color: #333333;
+    font-family: "Montserrat", Sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.elementor-25 .elementor-element.elementor-element-0c47cc6 .ekit-dropcap-cotnent:first-child:first-letter {
+    color: var( --e-global-color-24a0187);
+    font-family: "Montserrat", Sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+}
+
+.elementor-25 .elementor-element.elementor-element-5a89562 {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.elementor-25 .elementor-element.elementor-element-3b54ee3 {
+    --display: flex;
+    --min-height: 250px;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --justify-content: center;
+    --padding-top: 10px;
+    --padding-bottom: 10px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-3b54ee3:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-3b54ee3>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-ae64677);
+}
+
+.elementor-25 .elementor-element.elementor-element-981cfe8 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-f87dcba {
+    width: var( --container-widget-width, 51%);
+    max-width: 51%;
+    --container-widget-width: 51%;
+    --container-widget-flex-grow: 0;
+    text-align: left;
+}
+
+.elementor-25 .elementor-element.elementor-element-f87dcba .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-60e2a31 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 20px;
+    --row-gap: 0px;
+    --column-gap: 20px;
+    --padding-top: 0px;
+    --padding-bottom: 10px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5072b40 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --justify-content: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(30px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(30px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(30px/2);
+    margin-left: calc(30px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-30px/2);
+    margin-left: calc(-30px/2);
+}
+
+body.rtl .elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-30px/2);
+}
+
+body:not(.rtl) .elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-30px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-text {
+    color: var( --e-global-color-ae64677);
+    padding-left: 10px;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item:hover .elementor-icon-list-text {
+    color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item a>img {
+    width: 200px;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item .meta-lists>span i {
+    font-size: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item .meta-lists>span svg {
+    max-width: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item .meta-lists>span i,
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item .meta-lists>span svg {
+    margin-right: 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item .meta-lists>span {
+    color: #7f8595;
+}
+
+.elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item .meta-lists svg path {
+    stroke: #7f8595;
+    fill: #7f8595;
+}
+
+.elementor-25 .elementor-element.elementor-element-bb2b8e3 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 0px;
+    --row-gap: 0px;
+    --column-gap: 0px;
+    --margin-top: -150px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-bb2b8e3:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-bb2b8e3>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-widget-divider {
+    --divider-color: var( --e-global-color-secondary);
+}
+
+.elementor-widget-divider .elementor-divider__text {
+    color: var( --e-global-color-secondary);
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-secondary-font-weight);
+}
+
+.elementor-widget-divider.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-widget-divider.elementor-view-framed .elementor-icon,
+.elementor-widget-divider.elementor-view-default .elementor-icon {
+    color: var( --e-global-color-secondary);
+    border-color: var( --e-global-color-secondary);
+}
+
+.elementor-widget-divider.elementor-view-framed .elementor-icon,
+.elementor-widget-divider.elementor-view-default .elementor-icon svg {
+    fill: var( --e-global-color-secondary);
+}
+
+.elementor-25 .elementor-element.elementor-element-5155c8b {
+    --divider-border-style: solid;
+    --divider-color: var( --e-global-color-24a0187);
+    --divider-border-width: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5155c8b.elementor-element {
+    --order: -99999/* order start hack */
+    ;
+}
+
+.elementor-25 .elementor-element.elementor-element-5155c8b>.elementor-widget-container {
+    border-radius: 10px 10px 10px 10px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5155c8b .elementor-divider-separator {
+    width: 100%;
+    margin: 0 auto;
+    margin-center: 0;
+}
+
+.elementor-25 .elementor-element.elementor-element-5155c8b .elementor-divider {
+    text-align: center;
+    padding-block-start: 0px;
+    padding-block-end: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-98b7175 {
+    --spacer-size: 100px;
+}
+
+.elementor-25 .elementor-element.elementor-element-97221e2 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-97221e2 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var( --e-global-color-ae64677);
+}
+
+.elementor-25 .elementor-element.elementor-element-63f67a4 {
+    --divider-border-style: solid;
+    --divider-color: var( --e-global-color-24a0187);
+    --divider-border-width: 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-63f67a4 .elementor-divider-separator {
+    width: 20%;
+    margin: 0 auto;
+    margin-center: 0;
+}
+
+.elementor-25 .elementor-element.elementor-element-63f67a4 .elementor-divider {
+    text-align: center;
+    padding-block-start: 15px;
+    padding-block-end: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-ebda33c {
+    --display: flex;
+}
+
+.elementor-widget-counter .elementor-counter-number-wrapper {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-widget-counter .elementor-counter-title {
+    color: var( --e-global-color-secondary);
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-secondary-font-weight);
+}
+
+.elementor-25 .elementor-element.elementor-element-bd3ebb4>.elementor-widget-container {
+    padding: 0px 50px 0px 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-bd3ebb4 .elementor-counter-number-wrapper {
+    text-align: {
+            {
+            VALUE
+        }
+    }
+    ;
+    --counter-prefix-grow:1;
+    --counter-suffix-grow:1;
+    --counter-number-grow:0;
+    color:var( --e-global-color-ae64677);
+    font-family:"Montserrat",
+    Sans-serif;
+    font-size:60px;
+    font-weight:600;
+}
+
+.elementor-25 .elementor-element.elementor-element-7c5401c>.elementor-widget-container {
+    padding: 0px 30px 0px 30px;
+}
+
+.elementor-25 .elementor-element.elementor-element-7c5401c {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-7c5401c .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: var( --e-global-color-text);
+}
+
+.elementor-25 .elementor-element.elementor-element-3972cd3 {
+    --display: flex;
+}
+
+.elementor-25 .elementor-element.elementor-element-fb282c3>.elementor-widget-container {
+    padding: 0px 50px 0px 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-fb282c3 .elementor-counter-number-wrapper {
+    text-align: {
+            {
+            VALUE
+        }
+    }
+    ;
+    --counter-prefix-grow:1;
+    --counter-suffix-grow:1;
+    --counter-number-grow:0;
+    color:var( --e-global-color-ae64677);
+    font-family:"Montserrat",
+    Sans-serif;
+    font-size:60px;
+    font-weight:600;
+}
+
+.elementor-25 .elementor-element.elementor-element-0f3e4d9>.elementor-widget-container {
+    padding: 0px 30px 0px 30px;
+}
+
+.elementor-25 .elementor-element.elementor-element-0f3e4d9 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-0f3e4d9 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: var( --e-global-color-text);
+}
+
+.elementor-25 .elementor-element.elementor-element-54ad5e4 {
+    --display: flex;
+}
+
+.elementor-25 .elementor-element.elementor-element-c1e82bd>.elementor-widget-container {
+    padding: 0px 50px 0px 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-c1e82bd .elementor-counter-number-wrapper {
+    text-align: {
+            {
+            VALUE
+        }
+    }
+    ;
+    --counter-prefix-grow:1;
+    --counter-suffix-grow:1;
+    --counter-number-grow:0;
+    color:var( --e-global-color-ae64677);
+    font-family:"Montserrat",
+    Sans-serif;
+    font-size:60px;
+    font-weight:600;
+}
+
+.elementor-25 .elementor-element.elementor-element-803f322>.elementor-widget-container {
+    padding: 0px 30px 0px 30px;
+}
+
+.elementor-25 .elementor-element.elementor-element-803f322 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-803f322 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: var( --e-global-color-text);
+}
+
+.elementor-25 .elementor-element.elementor-element-aae6a4b {
+    --display: flex;
+}
+
+.elementor-25 .elementor-element.elementor-element-109b939>.elementor-widget-container {
+    padding: 0px 50px 0px 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-109b939 .elementor-counter-number-wrapper {
+    text-align: {
+            {
+            VALUE
+        }
+    }
+    ;
+    --counter-prefix-grow:1;
+    --counter-suffix-grow:1;
+    --counter-number-grow:0;
+    color:var( --e-global-color-ae64677);
+    font-family:"Montserrat",
+    Sans-serif;
+    font-size:60px;
+    font-weight:600;
+}
+
+.elementor-25 .elementor-element.elementor-element-85526a7>.elementor-widget-container {
+    padding: 0px 30px 0px 30px;
+}
+
+.elementor-25 .elementor-element.elementor-element-85526a7 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-85526a7 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: var( --e-global-color-text);
+}
+
+.elementor-25 .elementor-element.elementor-element-d9390b7 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 40px;
+    --padding-right: 40px;
+}
+
+.elementor-25 .elementor-element.elementor-element-d9390b7:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-d9390b7>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://lmps.ind.in/wp-content/uploads/2025/01/child-2835430_1280.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+.elementor-25 .elementor-element.elementor-element-6587e40 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 0px;
+    --row-gap: 0px;
+    --column-gap: 0px;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-109abed {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 50px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-109abed:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-109abed>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #E6E6E6;
+}
+
+.elementor-25 .elementor-element.elementor-element-702f6e0 {
+    text-align: left;
+}
+
+.elementor-25 .elementor-element.elementor-element-702f6e0 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #3E266B;
+}
+
+.elementor-25 .elementor-element.elementor-element-a4b8237 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 50px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-a4b8237:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-a4b8237>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-ae64677);
+}
+
+.elementor-25 .elementor-element.elementor-element-0e016b8 {
+    text-align: left;
+}
+
+.elementor-25 .elementor-element.elementor-element-0e016b8 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-5ede925 {
+    --display: flex;
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(20px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(20px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(20px/2);
+    margin-left: calc(20px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-20px/2);
+    margin-left: calc(-20px/2);
+}
+
+body.rtl .elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-20px/2);
+}
+
+body:not(.rtl) .elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-20px/2);
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-text {
+    color: #FFFFFF;
+    padding-left: 10px;
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-item {
+    font-family: "Montserrat", Sans-serif;
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-item .meta-lists>span {
+    font-family: "Montserrat", Sans-serif;
+    color: #7f8595;
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-item .meta-lists>span i,
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-item .meta-lists>span svg {
+    margin-right: 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-item .meta-lists svg path {
+    stroke: #7f8595;
+    fill: #7f8595;
+}
+
+.elementor-25 .elementor-element.elementor-element-ab6ded5 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 20px;
+    --padding-bottom: 20px;
+    --padding-left: 20px;
+    --padding-right: 20px;
+}
+
+.elementor-25 .elementor-element.elementor-element-ab6ded5:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-ab6ded5>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-67a866e);
+}
+
+.elementor-25 .elementor-element.elementor-element-e309c8f {
+    --display: flex;
+}
+
+.elementor-25 .elementor-element.elementor-element-b72cb10.elementor-element {
+    --order: -99999/* order start hack */
+    ;
+}
+
+.elementor-25 .elementor-element.elementor-element-b72cb10 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-b72cb10 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #3E266B;
+}
+
+.elementor-25 .elementor-element.elementor-element-b5bd119 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-b5bd119 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-fe65b11 {
+    --display: flex;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider {
+    --ekit_testimonial_left_right_spacing: 20px;
+    --ekit_testimonial_slidetoshow: 3;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider-block-style-three .elementskit-icon-content.commentor-badge::before {
+    background-color: var( --e-global-color-24a0187);
+    border-radius: 50%;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider .swiper-pagination span.swiper-pagination-bullet-active {
+    background-color: var( --e-global-color-ae64677);
+    width: 8px;
+    height: 8px;
+    transform: scale(1.2);
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-tootltip-testimonial .elementskit-commentor-content,
+.elementor-25 .elementor-element.elementor-element-f68feb4 .ekit-main-swiper .elementskit-single-testimonial-slider,
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial_card {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-single-testimonial-slider .elementskit-watermark-icon>i {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider-block-style .elementskit-commentor-content>i {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider-block-style-two .elementskit-icon-content>i {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider-block-style-three .elementskit-icon-content>i {
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-watermark-icon svg path {
+    stroke: #FFFFFF;
+    fill: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-profile-info .elementskit-author-name {
+    margin-bottom: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-commentor-bio .elementskit-commentor-image>img {
+    height: 126px;
+    width: 126px;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider .swiper-pagination {
+    bottom: -50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider .swiper-pagination span {
+    width: 8px;
+    height: 8px;
+}
+
+.elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider .swiper-pagination span:not(:last-child) {
+    margin-right: 12px;
+}
+
+.elementor-25 .elementor-element.elementor-element-aea4b41 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 50px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-header>.elementskit-btn-link {
+    font-family: "Montserrat", Sans-serif;
+    color: var( --e-global-color-ae64677);
+}
+
+.elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card .elementskit-card-header>.elementskit-btn-link[aria-expanded="true"] {
+    color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion.curve-shape .elementskit-card-header>.elementskit-btn-link[aria-expanded=true] {
+    color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-body p {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-body {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-body p,
+.elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-body {
+    font-family: "Montserrat", Sans-serif;
+}
+
+.elementor-25 .elementor-element.elementor-element-ad13574.elementor-element {
+    --order: -99999/* order start hack */
+    ;
+}
+
+.elementor-25 .elementor-element.elementor-element-ad13574 {
+    text-align: left;
+}
+
+.elementor-25 .elementor-element.elementor-element-ad13574 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #3E266B;
+}
+
+.elementor-25 .elementor-element.elementor-element-597f123 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 50px;
+    --padding-bottom: 0px;
+    --padding-left: 100px;
+    --padding-right: 100px;
+}
+
+.elementor-25 .elementor-element.elementor-element-597f123:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-597f123>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-ae64677);
+}
+
+.elementor-25 .elementor-element.elementor-element-c73ce68 {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-c73ce68 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-950910c {
+    text-align: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-950910c .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial-slider {
+    --ekit_testimonial_left_right_spacing: 15px;
+    --ekit_testimonial_slidetoshow: 3;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-commentor-bio {
+    bottom: -98px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-tootltip-testimonial .elementskit-commentor-content,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .ekit-main-swiper .elementskit-single-testimonial-slider,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial_card {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-tootltip-testimonial .elementskit-commentor-content,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-single-testimonial-slider,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial_card {
+    padding: 50px 50px 50px 50px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-tootltip-testimonial .elementskit-commentor-content,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-single-testimonial-slider,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial_card {
+    border-radius: 5px 5px 5px 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-single-testimonial-slider .elementskit-commentor-content>p,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial_card .elementskit-commentor-coment {
+    font-family: "Montserrat", Sans-serif;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-stars>li>a,
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-stars>li>span {
+    color: var( --e-global-color-24a0187);
+    fill: var( --e-global-color-24a0187);
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-stars>li:not(:last-child) {
+    margin-right: 5px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial-slider-block-style-three .elementskit-icon-content.commentor-badge::before {
+    border-radius: 50%;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-profile-info .elementskit-author-name {
+    color: var( --e-global-color-ae64677);
+    font-family: "Montserrat", Sans-serif;
+    margin-bottom: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-profile-info .elementskit-author-des {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 15px;
+}
+
+.elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-commentor-bio .elementskit-commentor-image>img {
+    height: 70px;
+    width: 70px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2c0eeec {
+    --display: flex;
+    --min-height: 500px;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 0px;
+    --row-gap: 0px;
+    --column-gap: 0px;
+    --margin-top: -200px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 250px;
+    --padding-bottom: 0px;
+    --padding-left: 50px;
+    --padding-right: 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-2c0eeec:not(.elementor-motion-effects-element-type-background),
+.elementor-25 .elementor-element.elementor-element-2c0eeec>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F0F0EF;
+}
+
+.elementor-25 .elementor-element.elementor-element-ce0ce54 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --justify-content: center;
+}
+
+.elementor-25 .elementor-element.elementor-element-2c22441 {
+    width: var( --container-widget-width, 60%);
+    max-width: 60%;
+    --container-widget-width: 60%;
+    --container-widget-flex-grow: 0;
+    text-align: left;
+}
+
+.elementor-25 .elementor-element.elementor-element-2c22441 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    color: #3E266B;
+}
+
+.elementor-25 .elementor-element.elementor-element-4968114 {
+    width: var( --container-widget-width, 60%);
+    max-width: 60%;
+    --container-widget-width: 60%;
+    --container-widget-flex-grow: 0;
+}
+
+.elementor-25 .elementor-element.elementor-element-4968114 .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var( --e-global-color-ae64677);
+}
+
+.elementor-25 .elementor-element.elementor-element-9b74d13 .elementor-button {
+    background-color: #61CE7000;
+    font-family: "Montserrat", Sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    fill: var( --e-global-color-ae64677);
+    color: var( --e-global-color-ae64677);
+    border-style: solid;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-25 .elementor-element.elementor-element-9b74d13 .elementor-button-content-wrapper {
+    flex-direction: row;
+}
+
+.elementor-25 .elementor-element.elementor-element-9b74d13 .elementor-button .elementor-button-content-wrapper {
+    gap: 30px;
+}
+
+.elementor-25 .elementor-element.elementor-element-3a5ea07 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-widget-image .widget-image-caption {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-25 .elementor-element.elementor-element-8c53d24>.elementor-widget-container {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-25 .elementor-element.elementor-element-8c53d24 img {
+    width: 100%;
+}
+
+:root {
+    --page-title-display: none;
+}
+
+@media(max-width:1024px) {
+    .elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider {
+        --ekit_testimonial_left_right_spacing: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial-slider {
+        --ekit_testimonial_left_right_spacing: 10px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider .bdt-prime-slider-content .bdt-main-title .bdt-title-tag {
+        font-size: 30px;
+    }
+    .elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider .bdt-slider-excerpt {
+        font-size: 14px;
+    }
+    .elementor-25 .elementor-element.elementor-element-485ca38 .bdt-prime-slider-dragon .bdt-ps-dragon-button .bdt-ps-button-text {
+        font-size: 18px;
+    }
+    .elementor-25 .elementor-element.elementor-element-0aca724 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-df11a05 .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-b56bf03 .elementor-button {
+        padding: 15px 20px 15px 20px;
+    }
+    .elementor-25 .elementor-element.elementor-element-2251d07 .elementor-icon-box-title,
+    .elementor-25 .elementor-element.elementor-element-2251d07 .elementor-icon-box-title a {
+        font-size: 22px;
+    }
+    .elementor-25 .elementor-element.elementor-element-1eeb155 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-1aee4b6 .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-158691e {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-25 .elementor-element.elementor-element-d43afda .elementor-icon-list-item>a {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-25 .elementor-element.elementor-element-2d52d91 .elementor-icon-list-item>a {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-25 .elementor-element.elementor-element-ba70ec0 .elementor-icon-list-item>a {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-25 .elementor-element.elementor-element-533d08b .elementor-icon-list-item>a {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-b1b4eb0 .elementor-button {
+        padding: 15px 20px 15px 20px;
+    }
+    .elementor-25 .elementor-element.elementor-element-1ea100c {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-0c47cc6 .ekit-dropcap-cotnent {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5a89562 {
+        font-size: 14px;
+    }
+    .elementor-25 .elementor-element.elementor-element-3b54ee3 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-f87dcba .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-60e2a31 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item {
+        font-size: 14px;
+    }
+    .elementor-25 .elementor-element.elementor-element-933b90b .elementor-icon-list-item a>img {
+        width: 70px;
+    }
+    .elementor-25 .elementor-element.elementor-element-bb2b8e3 {
+        --margin-top: 0px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-25 .elementor-element.elementor-element-bd3ebb4 .elementor-counter-number-wrapper {
+        font-size: 50px;
+    }
+    .elementor-25 .elementor-element.elementor-element-fb282c3 .elementor-counter-number-wrapper {
+        font-size: 50px;
+    }
+    .elementor-25 .elementor-element.elementor-element-c1e82bd .elementor-counter-number-wrapper {
+        font-size: 50px;
+    }
+    .elementor-25 .elementor-element.elementor-element-109b939 .elementor-counter-number-wrapper {
+        font-size: 50px;
+    }
+    .elementor-25 .elementor-element.elementor-element-d9390b7 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+    .elementor-25 .elementor-element.elementor-element-109abed {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-702f6e0 .elementor-heading-title {
+        font-size: 22px;
+    }
+    .elementor-25 .elementor-element.elementor-element-a4b8237 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-0e016b8 .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5ede925 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-25 .elementor-element.elementor-element-28f3c34 .elementor-icon-list-item {
+        font-size: 14px;
+    }
+    .elementor-25 .elementor-element.elementor-element-ab6ded5 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-b72cb10 .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-f68feb4 .elementskit-testimonial-slider {
+        --ekit_testimonial_left_right_spacing: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-aea4b41 {
+        --padding-top: 50px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-header>.elementskit-btn-link {
+        font-size: 14px;
+    }
+    .elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-body p,
+    .elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-body {
+        font-size: 13px;
+    }
+    .elementor-25 .elementor-element.elementor-element-a4ee598 .elementskit-accordion .elementskit-card-body {
+        padding: 0px 10px 10px 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-ad13574 .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-597f123 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-950910c .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial-slider {
+        --ekit_testimonial_left_right_spacing: 10px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-single-testimonial-slider .elementskit-commentor-content>p,
+    .elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-testimonial_card .elementskit-commentor-coment {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-watermark-icon>i {
+        font-size: 30px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-watermark-icon>svg {
+        width: 30px;
+    }
+    .elementor-25 .elementor-element.elementor-element-5b9b00b .elementskit-profile-info .elementskit-author-name {
+        font-size: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-2c0eeec {
+        --padding-top: 250px;
+        --padding-bottom: 0px;
+        --padding-left: 15px;
+        --padding-right: 15px;
+    }
+    .elementor-25 .elementor-element.elementor-element-ce0ce54 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-25 .elementor-element.elementor-element-2c22441 .elementor-heading-title {
+        font-size: 25px;
+    }
+    .elementor-25 .elementor-element.elementor-element-4968114 .elementor-heading-title {
+        font-size: 18px;
+    }
+    .elementor-25 .elementor-element.elementor-element-9b74d13 .elementor-button {
+        font-size: 18px;
+    }
+}
+
+@media(min-width:768px) {
+    .elementor-25 .elementor-element.elementor-element-64cbca6 {
+        --width: 33.3333%;
+    }
+    .elementor-25 .elementor-element.elementor-element-3d4e9aa {
+        --width: 66.6666%;
+    }
+    .elementor-25 .elementor-element.elementor-element-1b0acbe {
+        --width: 33.33%;
+    }
+    .elementor-25 .elementor-element.elementor-element-54b574a {
+        --width: 33.33%;
+    }
+    .elementor-25 .elementor-element.elementor-element-53eefa3 {
+        --width: 33.33%;
+    }
+    .elementor-25 .elementor-element.elementor-element-5072b40 {
+        --width: 75%;
+    }
+    .elementor-25 .elementor-element.elementor-element-bb2b8e3 {
+        --width: 25%;
+    }
+    .elementor-25 .elementor-element.elementor-element-109abed {
+        --width: 50%;
+    }
+    .elementor-25 .elementor-element.elementor-element-a4b8237 {
+        --width: 50%;
+    }
+    .elementor-25 .elementor-element.elementor-element-ab6ded5 {
+        --content-width: 1200px;
+    }
+    .elementor-25 .elementor-element.elementor-element-ce0ce54 {
+        --width: 50%;
+    }
+    .elementor-25 .elementor-element.elementor-element-3a5ea07 {
+        --width: 50%;
+    }
+}
